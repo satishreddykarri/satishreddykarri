@@ -1,21 +1,17 @@
-<h1 align="center">Hi 👋, I'm Karri Sai Krishna Naga Satish Reddy</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Satish Reddy, spelled out in a GitHub contribution graph. Backend developer at Digno Solutions, Hyderabad.">
+</picture>
 
-<h3 align="center">AI/ML Engineer · Software Engineer</h3>
+I build backends in **Go**: REST APIs with **Gin**, data in **PostgreSQL**, shipped with **Docker**. I studied Computer Science (AI & ML), so I also build with AI agents and computer vision.
 
-<p align="center">
-  <img align="right" alt="Coding" width="400" src="https://res.cloudinary.com/dwzcacwy9/image/upload/v1719688122/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f3733303730332f73637265656e73686f74732f363538313234332f6176656e746f2e676966_h4plny.gif">
-</p>
+| Project | What it does | Built with |
+|:--|:--|:--|
+| [**ShortLab**](https://github.com/satishreddykarri/shortlab) | Shortens links and counts every click | Go, Gin, PostgreSQL |
+| [**Agentic Tree**](https://github.com/satishreddykarri/Agentic-Tree-DataStructure-Visualizer) | Edits a binary tree from plain English | FastAPI, LangGraph, React |
+| [**Traffic Signals**](https://github.com/satishreddykarri/Traffic_Management_System) | Times green lights by counting vehicles | Python, YOLOv8 |
 
-<br>
-
-- 🤖 I build **Machine Learning and Computer Vision systems** for practical applications.
-- 💻 I work across **AI/ML, Backend Engineering, and Full-Stack Development**.
-- 🛠️ I enjoy building with **Python, Go, JavaScript, React, Node.js, Express.js, and Flutter**.
-- 🧠 Currently exploring **AI systems, scalable APIs, Computer Vision, and AI automation**.
-- 🧩 I have solved **400+ problems on LeetCode**.
-- 📫 Reach me at **satishreddykarri121@gmail.com**
-
-<br clear="right"/>
+[Portfolio](https://satishreddykarri.github.io/Portfolio/) · [LeetCode, 400+ solved](https://leetcode.com/u/nagasatishreddykarri/) · [Email me](mailto:satishreddykarri121@gmail.com)
 
 ---
 
