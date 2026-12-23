@@ -8,9 +8,8 @@ I'm also doing my M.Tech, after a B.Tech in Computer Science (AI & ML). On [Tech
 
 ## What I work with
 
-| | |
+| Backend | Go, Gin, REST APIs, Node.js, Express.js |
 |:--|:--|
-| **Backend** | Go, Gin, REST APIs, Node.js, Express.js |
 | **Databases** | PostgreSQL, SQL, MongoDB, Firebase, Supabase |
 | **Tools** | Docker, Git, GitHub Actions, Postman |
 | **AI & ML** | Python, YOLOv8, OpenCV, Scikit-learn, LangGraph, n8n |
