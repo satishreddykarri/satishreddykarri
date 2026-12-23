@@ -1,123 +1,111 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Satish Reddy, spelled out in a GitHub contribution graph. Backend developer at Digno Solutions, Hyderabad.">
-</picture>
+<img src="assets/lineup.svg" width="100%" alt="Who killed the server? A police lineup of four suspects: DNS, the Database, the Cache and the Friday Deploy. 2:47 AM. The API stops answering. One of these four did it.">
 
-I build backends in **Go**: REST APIs with **Gin**, data in **PostgreSQL**, shipped with **Docker**. I studied Computer Science (AI & ML), so I also build with AI agents and computer vision.
+Your case. Question the suspects, then make your accusation.
 
-| Project | What it does | Built with |
-|:--|:--|:--|
-| [**ShortLab**](https://github.com/satishreddykarri/shortlab) | Shortens links and counts every click | Go, Gin, PostgreSQL |
-| [**Agentic Tree**](https://github.com/satishreddykarri/Agentic-Tree-DataStructure-Visualizer) | Edits a binary tree from plain English | FastAPI, LangGraph, React |
-| [**Traffic Signals**](https://github.com/satishreddykarri/Traffic_Management_System) | Times green lights by counting vehicles | Python, YOLOv8 |
+## Question the suspects
 
-[Portfolio](https://satishreddykarri.github.io/Portfolio/) · [LeetCode, 400+ solved](https://leetcode.com/u/nagasatishreddykarri/) · [Email me](mailto:satishreddykarri121@gmail.com)
-
----
-
-### `CONNECT WITH ME`
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/karri-sai-krishna-naga-satish-reddy-5ab5b1264/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" alt="LinkedIn"/>
-  </a>
-  <a href="https://kaggle.com/karrinagasatishreddy" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" height="30" width="40" alt="Kaggle"/>
-  </a>
-  <a href="https://instagram.com/satishreddykarri_121" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="30" width="40" alt="Instagram"/>
-  </a>
-  <a href="https://leetcode.com/u/nagasatishreddykarri/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" height="30" width="40" alt="LeetCode"/>
-  </a>
-  <a href="https://satishreddykarri.github.io/Portfolio/" target="_blank">
-    <img src="https://img.icons8.com/fluency/48/domain.png" height="30" width="30" alt="Portfolio"/>
-  </a>
-</p>
-
----
-
-### `WHAT I WORK WITH`
-
-**AI / Machine Learning**
-
-`Machine Learning` `Computer Vision` `YOLOv8` `OpenCV`  
-`Scikit-learn` `NumPy` `Pandas` `AI Agents` `n8n`
-
-**Languages**
-
-`Python` `Go` `Java` `JavaScript` `C` `SQL` `Dart`
-
-**Web / Backend / Mobile**
-
-`Node.js` `Express.js` `React` `Flutter` `MERN Stack` `REST APIs`
-
-**Data / Tools**
-
-`MongoDB` `Firebase` `Supabase` `Tableau` `Splunk`  
-`Git` `GitHub Actions` `Postman` `DBeaver`
-
----
-
-### `LANGUAGES AND TOOLS`
-
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" height="40" alt="Python"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" width="40" height="40" alt="Go"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" height="40" alt="Java"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40" height="40" alt="C"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40" height="40" alt="HTML5"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40" height="40" alt="CSS3"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="50" height="40" alt="Node.js"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" width="50" height="40" alt="Express.js"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40" height="40" alt="React"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" width="40" height="40" alt="Flutter"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="50" height="40" alt="MongoDB"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="40" height="40" alt="OpenCV"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="40" height="40" alt="NumPy"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="40" height="40" alt="Pandas"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40" height="40" alt="Git"/>
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="40" height="40" alt="Postman"/>
-  <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/n8n.svg" width="40" height="40" alt="n8n"/>
-</p>
-
----
-
-### `CURRENTLY EXPLORING`
-
-`Machine Learning` · `Computer Vision` · `AI Systems`  
-`Backend Engineering` · `REST APIs` · `AI Automation`
-
+<details>
+<summary><img src="assets/dns.svg" width="56" align="middle" alt=""> &nbsp;<b>DNS</b></summary>
 <br>
 
-I like learning by building — experimenting with models, developing applications,
-and connecting AI with real software.
+> "It's always me, isn't it? Not tonight. I answered every single call."
 
----
+```text
+02:47:03  dns    lookup api.internal   ok   4 ms
+```
 
-### `FIND ME AROUND THE WEB`
+</details>
 
-🌐 **Portfolio** → [satishreddykarri.github.io/Portfolio](https://satishreddykarri.github.io/Portfolio/)
-
-💼 **LinkedIn** → [Karri Sai Krishna Naga Satish Reddy](https://www.linkedin.com/in/karri-sai-krishna-naga-satish-reddy-5ab5b1264/)
-
-📊 **Kaggle** → [karrinagasatishreddy](https://kaggle.com/karrinagasatishreddy)
-
-⚡ **LeetCode** → [satishreddykarri](https://leetcode.com/u/nagasatishreddykarri/)
-
-🐙 **GitHub** → [satishreddykarri](https://github.com/satishreddykarri)
-
-✉️ **Email** → [satishreddykarri121@gmail.com](mailto:satishreddykarri121@gmail.com)
-
----
-
-<div align="center">
-
-`AI/ML` · `Computer Vision` · `Backend` · `Software Engineering`
-
+<details>
+<summary><img src="assets/database.svg" width="56" align="middle" alt=""> &nbsp;<b>The Database</b></summary>
 <br>
 
-**Thanks for stopping by! 👋**
+> "They all came at once. Every request, straight to me. I had nothing left."
 
-</div>
+```text
+02:31:04  db     connections    41 / 100
+02:31:09  db     connections   100 / 100
+02:47:00  db     too many clients, refusing connections
+```
+
+</details>
+
+<details>
+<summary><img src="assets/cache.svg" width="56" align="middle" alt=""> &nbsp;<b>The Cache</b></summary>
+<br>
+
+> "I usually take most of the traffic. Then I looked down and I was empty. Everything I knew, gone in the same second."
+
+```text
+02:31:00  cache  expired 48,210 keys in 1 s
+02:31:01  cache  hit rate   96%  ->  0%
+```
+
+</details>
+
+<details>
+<summary><img src="assets/deploy.svg" width="56" align="middle" alt=""> &nbsp;<b>The Friday Deploy</b></summary>
+<br>
+
+> "Me? I was in and out by 6:31 PM. Tests were green. I only changed one line."
+
+```diff
+18:31:00  deploy  warm the cache, then go home
+- ttl := 6*time.Hour + rand.N(4*time.Hour)
++ ttl := 8 * time.Hour
+```
+
+</details>
+
+## Make your accusation
+
+<details>
+<summary><b>It was DNS</b></summary>
+<br>
+
+Not this time. It answered in 4 ms while everything else was falling over. Check the logs again.
+
+</details>
+
+<details>
+<summary><b>It was the Database</b></summary>
+<br>
+
+That's where it hurt, not where it started. A hundred connections in five seconds means something stopped protecting it. **What stood in front of the database?**
+
+</details>
+
+<details>
+<summary><b>It was the Cache</b></summary>
+<br>
+
+Very close. It did lose everything at 2:31 AM. But a cache only forgets when it's told to. **What happened exactly eight hours earlier?**
+
+</details>
+
+<details>
+<summary><b>It was the Friday Deploy</b></summary>
+<br>
+
+<img src="assets/case-closed.svg" width="100%" alt="Case closed. It went out at 6:31 PM and changed one line. Eight hours later, at 2:31 AM, everything expired at once.">
+
+You got it. The old code gave each key a slightly different expiry time. The new line gave them all the same one, so the whole cache emptied in one second and every request landed on the database. It's called a **cache stampede**, and putting the randomness back fixes it.
+
+The database crashed, but the cause was one line, eight hours earlier. Finding that line is my favourite part of the job. **If you solved it, we should talk:** [satishreddykarri121@gmail.com](mailto:satishreddykarri121@gmail.com)
+
+</details>
+
+## The detective
+
+I'm **Karri Sai Krishna Naga Satish Reddy**, a backend developer at Digno Solutions. When something breaks, I trace it back to where it started. I'm also doing my M.Tech, and I run [TechTraze](https://www.instagram.com/techtraze/), where I show how everyday tech really works.
+
+| My kit | |
+|:--|:--|
+| **Every case** | Go, Gin, PostgreSQL, SQL, REST APIs, Docker, Git, GitHub Actions, Postman |
+| **When it needs AI** | Python, YOLOv8, OpenCV, Scikit-learn, Pandas, LangGraph, n8n |
+| **When it needs a face** | JavaScript, React, Node.js, Express.js, Flutter |
+| **Other places data hides** | MongoDB, Firebase, Supabase, Splunk, Tableau |
+
+## Call the detective
+
+[Email](mailto:satishreddykarri121@gmail.com) · [LinkedIn](https://www.linkedin.com/in/karri-sai-krishna-naga-satish-reddy-5ab5b1264/) · [Portfolio](https://satishreddykarri.github.io/Portfolio/) · [LeetCode, 400+ solved](https://leetcode.com/u/nagasatishreddykarri/) · [Kaggle](https://kaggle.com/karrinagasatishreddy) · [Instagram](https://instagram.com/satishreddykarri_121)
