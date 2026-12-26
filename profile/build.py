@@ -158,7 +158,7 @@ def draw(data):
     card('stats',316,f'{total} contributions in the last year, a best streak of {best} days, 400+ LeetCode problems solved',stats,'.bk{animation:bk .35s ease-out backwards}@keyframes bk{from{opacity:0;transform:translateY(-60px)}}')
     def lvl(n): return 0 if n==0 else 1 if n<=3 else 2 if n<=9 else 3 if n<=30 else 4
     def streak(t):
-        o=[head(t,'streak','the last 12 months')];P=14.7;S=12.2;pm=None
+        o=[head(t,'streak','the last 12 months')+(tx(f'{run} day streak',812,42,24,t['hi'],800,'e') if run>1 else '')];P=14.7;S=12.2;pm=None
         for i,(d,n) in enumerate(days):
             w,r=(i+off)//7,(i+off)%7;x=29+w*P;y=88+r*P
             if r==0 and d.month!=pm:
