@@ -31,7 +31,10 @@ def latest_commits(api=api, n=5):
     repos = [r for r in api(f'/users/{USER}/repos?sort=pushed&per_page=30')
              if not r['fork'] and not r['private'] and r['name'] != USER and r['size']]
     for repo in repos[:15]:
-        for c in api(f"/repos/{repo['full_name']}/commits?author={USER}&per_page=30"):
+        for c in api(f"/repos/{repo['full_name']}/commits?per_page=100"):
+            # GitHub's ?author= filter misses some of my commits, so check each one here.
+            if (c['author'] or {}).get('login') != USER:
+                continue
             msg = c['commit']['message'].split('\n')[0].strip()
             if len(c['parents']) > 1 or DULL.match(msg) or (repo['name'], msg) in seen:
                 continue
