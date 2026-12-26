@@ -1,20 +1,18 @@
-<img src="assets/desk.svg" width="100%" alt="One desk from day to night. By day, a backend developer at Digno Solutions. At sunset, an M.Tech student. At night, the creator of TechTraze.">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="SATISH. Backend developer at Digno Solutions. I trace bugs back to where they started."></picture>
 
-## Hi, I'm Satish
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About: my five latest commits, updated automatically"></picture>
 
-I'm **Karri Sai Krishna Naga Satish Reddy**, a backend developer at Digno Solutions. I build APIs in Go, and when something breaks, I trace it back to where it started.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Stack: Go, Gin, Postgres, Docker, REST, MongoDB, Git, Actions, Python, OpenCV, YOLOv8, LangGraph, JavaScript, React, Flutter, Postman"></picture>
 
-I'm also doing my M.Tech, after a B.Tech in Computer Science (AI & ML). On [TechTraze](https://www.instagram.com/techtraze/), I show how everyday tech really works.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="My contributions by month, streak and 400+ LeetCode problems solved"></picture>
 
-## What I work with
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Contribution calendar for the last 12 months"></picture>
 
-| Backend | Go, Gin, REST APIs, Node.js, Express.js |
-|:--|:--|
-| **Databases** | PostgreSQL, SQL, MongoDB, Firebase, Supabase |
-| **Tools** | Docker, Git, GitHub Actions, Postman |
-| **AI & ML** | Python, YOLOv8, OpenCV, Scikit-learn, LangGraph, n8n |
-| **Apps** | JavaScript, React, Flutter |
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-head-dark.svg"><img src="assets/p-head-light.svg" width="100%" alt="Projects"></picture>
 
-## Let's talk
+<p align="center"><a href="https://github.com/satishreddykarri/shortlab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-shortlab-dark.svg"><img src="assets/p-shortlab-light.svg" width="49%" alt="ShortLab, a URL shortener in Go"></picture></a> <a href="https://github.com/satishreddykarri/Movie_Recommendation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-movies-dark.svg"><img src="assets/p-movies-light.svg" width="49%" alt="Movie Recommendation API in Go"></picture></a>
+<a href="https://github.com/satishreddykarri/Agentic-Tree-DataStructure-Visualizer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-tree-dark.svg"><img src="assets/p-tree-light.svg" width="49%" alt="Agentic Tree"></picture></a> <a href="https://github.com/satishreddykarri/Traffic_Management_System"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p-traffic-dark.svg"><img src="assets/p-traffic-light.svg" width="49%" alt="Traffic Signals"></picture></a></p>
 
-[Email](mailto:satishreddykarri121@gmail.com) · [LinkedIn](https://www.linkedin.com/in/karri-sai-krishna-naga-satish-reddy-5ab5b1264/) · [Portfolio](https://satishreddykarri.github.io/Portfolio/) · [LeetCode, 400+ solved](https://leetcode.com/u/nagasatishreddykarri/) · [Kaggle](https://kaggle.com/karrinagasatishreddy) · [Instagram](https://instagram.com/satishreddykarri_121)
+<p align="center"><a href="mailto:satishreddykarri121@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/l-email-dark.svg"><img src="assets/l-email-light.svg" width="18%" alt="Email"></picture></a> <a href="https://www.linkedin.com/in/karri-sai-krishna-naga-satish-reddy-5ab5b1264/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/l-linkedin-dark.svg"><img src="assets/l-linkedin-light.svg" width="18%" alt="LinkedIn"></picture></a> <a href="https://satishreddykarri.github.io/Portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/l-portfolio-dark.svg"><img src="assets/l-portfolio-light.svg" width="18%" alt="Portfolio"></picture></a> <a href="https://www.instagram.com/techtraze/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/l-techtraze-dark.svg"><img src="assets/l-techtraze-light.svg" width="18%" alt="TechTraze on Instagram"></picture></a> <a href="https://leetcode.com/u/nagasatishreddykarri/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/l-leetcode-dark.svg"><img src="assets/l-leetcode-light.svg" width="18%" alt="LeetCode"></picture></a></p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/push-dark.svg"><img src="assets/push-light.svg" width="100%" alt="git push origin main, done"></picture>
